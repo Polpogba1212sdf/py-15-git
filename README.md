@@ -1,0 +1,1 @@
+.env is absent in git status because it is in .gitignore
